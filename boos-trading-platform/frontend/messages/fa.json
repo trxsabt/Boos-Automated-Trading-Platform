@@ -1,0 +1,75 @@
+{
+  "common": {
+    "appName": "Boos – پلتفرم معاملات خودکار",
+    "copyright": "© 2026 Boos Automated Trading Platform – All Rights Reserved",
+    "loading": "در حال بارگذاری...",
+    "save": "ذخیره",
+    "cancel": "انصراف",
+    "edit": "ویرایش",
+    "delete": "حذف",
+    "activate": "فعال‌سازی",
+    "deactivate": "غیرفعال‌سازی",
+    "login": "ورود",
+    "register": "ثبت‌نام",
+    "logout": "خروج",
+    "dashboard": "داشبورد",
+    "wallet": "کیف پول",
+    "strategies": "استراتژی‌ها",
+    "markets": "بازارها",
+    "history": "تاریخچه",
+    "notes": "یادداشت‌ها",
+    "settings": "تنظیمات",
+    "admin": "پنل ادمین",
+    "help": "راهنما"
+  },
+  "landing": {
+    "title": "معاملات خودکار بدون ریسک واقعی",
+    "subtitle": "با ۱۰۰ واحد پول مجازی شروع کنید و استراتژی Range Trading خود را تمرین کنید",
+    "ctaRegister": "ثبت‌نام رایگان",
+    "ctaLogin": "ورود به حساب",
+    "feature1": "یادگیری بدون ریسک",
+    "feature2": "داشبورد شخصی کامل",
+    "feature3": "کنترل کامل استراتژی",
+    "feature4": "کارمزد فقط از سود"
+  },
+  "auth": {
+    "email": "ایمیل",
+    "password": "رمز عبور (۸ رقم عددی)",
+    "fullName": "نام کامل",
+    "mobile": "شماره موبایل",
+    "nationalId": "کد ملی",
+    "registerTitle": "ثبت‌نام",
+    "loginTitle": "ورود",
+    "welcomeTitle": "خوش آمدید!",
+    "welcomeMessage": "۱۰۰ واحد پول مجازی به حساب شما تخصیص داده شد. می‌توانید بدون هیچ ریسک واقعی شروع به معامله کنید.",
+    "goToDashboard": "ورود به داشبورد"
+  },
+  "dashboard": {
+    "balance": "موجودی کیف پول مجازی",
+    "deposit": "واریز",
+    "withdraw": "برداشت",
+    "adminOnly": "این عملیات فقط توسط ادمین قابل انجام است",
+    "totalPnl": "سود و زیان کل",
+    "openTrades": "معاملات باز",
+    "closedTrades": "معاملات بسته",
+    "recentActivity": "فعالیت‌های اخیر",
+    "personalNotes": "یادداشت‌های شخصی"
+  },
+  "strategy": {
+    "create": "ایجاد استراتژی جدید",
+    "buyRange": "محدوده خرید",
+    "sellRange": "محدوده فروش",
+    "volume": "حجم معامله",
+    "stopLoss": "حد ضرر (SL)",
+    "takeProfit": "حد سود (TP)",
+    "breakoutKeep": "نگه داشتن استراتژی فعال",
+    "breakoutCancel": "لغو خودکار در صورت شکست محدوده",
+    "allowEditWithOpen": "اجازه ویرایش با پوزیشن باز",
+    "allowMulti": "اجازه چند استراتژی همزمان روی یک نماد"
+  },
+  "dataSource": {
+    "label": "منبع داده",
+    "binance": "Binance via CCXT",
+    "goldapi": "GoldAPI"
+  }
+}
