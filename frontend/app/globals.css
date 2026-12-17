@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #0B5FFF;
+  --primary-dark: #0747A6;
+  --bg-dark: #0F172A;
+  --success: #059669;
+  --danger: #DC2626;
+  --warning: #D97706;
+}
+
+body {
+  @apply bg-surface text-text-primary antialiased;
+}
+
+/* Professional button base */
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-2.5 font-medium
+         transition-all duration-200 ease-out
+         focus:outline-none focus:ring-2 focus:ring-offset-2
+         disabled:opacity-50 disabled:cursor-not-allowed
+         min-h-[44px];
+}
+
+.btn-primary {
+  @apply btn bg-primary text-white hover:bg-primary-dark
+         hover:scale-[1.02] active:scale-[0.98]
+         focus:ring-primary shadow-sm hover:shadow-md;
+}
+
+.btn-secondary {
+  @apply btn bg-white text-text-primary border border-slate-200
+         hover:bg-slate-50 hover:scale-[1.02] active:scale-[0.98]
+         focus:ring-slate-300;
+}
+
+.btn-success {
+  @apply btn bg-success text-white hover:brightness-110
+         hover:scale-[1.02] active:scale-[0.98]
+         focus:ring-success;
+}
+
+.btn-danger {
+  @apply btn bg-danger text-white hover:brightness-110
+         hover:scale-[1.02] active:scale-[0.98]
+         focus:ring-danger;
+}
+
+/* Help tooltip trigger */
+.help-trigger {
+  @apply inline-flex items-center justify-center w-5 h-5 rounded-full
+         bg-slate-200 text-slate-600 text-xs font-bold cursor-help
+         hover:bg-primary hover:text-white transition-colors;
+}
+
+/* Data source badge */
+.data-source {
+  @apply inline-flex items-center gap-1 text-xs text-text-secondary
+         bg-slate-100 px-2 py-0.5 rounded-full;
+}
